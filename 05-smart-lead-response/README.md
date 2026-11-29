@@ -22,7 +22,6 @@ Manually managing new leads and responding to inquiries can take time. This auto
 5. Slack sends a notification to the team.
 
 ## Workflow Screenshot
-
 ![Smart Lead Response System](smart-lead-response-workflow.png)
 
 ## What I Learned
