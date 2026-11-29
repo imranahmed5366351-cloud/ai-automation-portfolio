@@ -24,6 +24,7 @@ I build practical automation projects using n8n, AI tools, APIs, chatbots, and R
 2. [Trading Knowledge Base RAG Assistant](02-document-qa-rag/)
 
 3. [AI Content Repurposing & Auto-Publishing System](ai-content-publisher/)
+4. - [Smart Lead Response System](05-smart-lead-response/)
 ## Currently Learning
 
 - Python
