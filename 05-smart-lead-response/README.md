@@ -22,7 +22,7 @@ Manually managing new leads and responding to inquiries can take time. This auto
 5. Slack sends a notification to the team.
 
 ## Workflow Screenshot
-![Smart Lead Response System](smart-lead-response-workflow.png)
+![Smart Lead Response System](smart-lead-response-workflow.png.png)
 
 ## What I Learned
 - Building multi-step Zapier automations
